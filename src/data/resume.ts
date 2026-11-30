@@ -1,7 +1,8 @@
+import resumePdf from '../assets/Danish_Qureshi_FS_Resume.pdf';
 import type { ResumeConfig } from '../types';
 
 export const RESUME_CONFIG: ResumeConfig = {
-  url: '/resume.pdf',
+  url: resumePdf,
   filename: 'Danish-Qureshi-Resume.pdf',
 };
 

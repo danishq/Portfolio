@@ -2,6 +2,47 @@ import type { SkillCategory } from '../types';
 
 export const SKILL_CATEGORIES: SkillCategory[] = [
   {
+    id: 'frontend',
+    title: 'Frontend',
+    skills: [
+      'React.js',
+      'Redux Toolkit',
+      'HTML5',
+      'CSS3',
+      'DOM Manipulation',
+      'Tailwind CSS',
+      'Internationalization (i18n)',
+      'Service Workers',
+      'Web Push API',
+    ],
+    featuredSkills: ['DOM Manipulation', 'React.js'],
+  },
+  {
+    id: 'integrations',
+    title: 'Integrations',
+    skills: [
+      'Adobe Target',
+      'Mailgun',
+      'Razorpay',
+      'WordPress',
+      'WooCommerce',
+    ],
+    featuredSkills: ['Adobe Target'],
+  },
+  {
+    id: 'languages',
+    title: 'Languages',
+    skills: [
+      'Java',
+      'JavaScript',
+      'TypeScript',
+      'Python',
+      'PHP',
+      'Bash',
+    ],
+    featuredSkills: ['JavaScript', 'Java'],
+  },
+  {
     id: 'backend',
     title: 'Backend',
     skills: [
@@ -11,19 +52,6 @@ export const SKILL_CATEGORIES: SkillCategory[] = [
       'JWT Authentication',
       'Webhooks',
       'Change Data Capture (CDC)',
-    ],
-  },
-  {
-    id: 'languages',
-    title: 'Languages',
-    skills: [
-      'Java',
-      'TypeScript',
-      'JavaScript',
-      'Python',
-      'Rust',
-      'PHP',
-      'Bash',
     ],
   },
   {
@@ -37,31 +65,6 @@ export const SKILL_CATEGORIES: SkillCategory[] = [
     ],
   },
   {
-    id: 'frontend',
-    title: 'Frontend',
-    skills: [
-      'React.js',
-      'Redux Toolkit',
-      'GrapesJS',
-      'Tailwind CSS',
-      'HTML',
-      'CSS',
-      'i18n',
-      'Service Workers',
-      'Web Push API',
-    ],
-  },
-  {
-    id: 'integrations',
-    title: 'Integrations',
-    skills: [
-      'Mailgun',
-      'Razorpay',
-      'WordPress',
-      'WooCommerce',
-    ],
-  },
-  {
     id: 'infrastructure',
     title: 'Infrastructure & Tools',
     skills: [
@@ -72,7 +75,6 @@ export const SKILL_CATEGORIES: SkillCategory[] = [
       'Cron Jobs',
       'Graphify',
       'Model Context Protocol (MCP)',
-      'Antigravity',
     ],
   },
 ];

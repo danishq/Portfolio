@@ -1,14 +1,14 @@
 .about-grid {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  gap: 48px;
+  gap: 32px;
   align-items: start;
 }
 
 .about-narrative {
   display: flex;
   flex-direction: column;
-  gap: 20px;
+  gap: 14px;
 }
 
 .about-lead-text {
@@ -34,9 +34,14 @@
   background-color: var(--color-card);
   border: 1px solid var(--color-border);
   border-radius: var(--radius-lg);
-  padding: 20px 24px;
+  padding: 16px 20px;
   transition: all 0.2s ease;
   box-shadow: var(--shadow-sm);
+}
+
+.focus-card--highlight {
+  border-color: var(--color-accent-border);
+  border-left: 3px solid var(--color-accent);
 }
 
 .focus-card:hover {

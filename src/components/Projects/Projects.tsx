@@ -12,7 +12,7 @@ export function Projects() {
             Featured Projects
           </h2>
           <p className="section-lead">
-            Selected projects covering developer tooling, e-commerce integrations, and full-stack REST applications.
+            Documented work spanning e-commerce platform integrations and AI-assisted codebase intelligence.
           </p>
         </div>
 

@@ -1,6 +1,6 @@
 # Danish Qureshi — Portfolio
 
-A single-page personal portfolio for **Danish Qureshi**, a backend-focused full stack developer. It presents experience, projects, and skills through a data-driven React interface, with a few production-style touches: scroll-spy navigation, a downloadable resume, clipboard feedback, an engagement-gated exit-intent popup, and a service worker for local notifications.
+A single-page personal portfolio for **Danish Qureshi**, a Full Stack Developer specializing in Java, Spring Boot, React, and Adobe Target. It presents experience, projects, skills, and education through a data-driven React interface, with a few production-style touches: scroll-spy navigation, a downloadable resume, clipboard feedback, an engagement-gated exit-intent popup, and a service worker for local notifications.
 
 **Live site:** [danishqureshi.online](https://danishqureshi.online/)
 
@@ -17,10 +17,10 @@ A single-page personal portfolio for **Danish Qureshi**, a backend-focused full 
 
 ## Features
 
-- **Sectioned layout** — Hero, About, Experience, Projects, Skills, and Contact, with semantic landmarks and an accessibility skip link.
+- **Sectioned layout** — Hero, About, Experience, Projects, Skills, Education, and Contact, with semantic landmarks.
 - **Scroll-spy navigation** — the desktop navbar highlights the section currently in view; mobile gets a slide-in drawer that closes on resize, Escape, or link selection.
-- **Data-driven content** — experience, projects, skills, and resume metadata live under `src/data/`, so content updates don't require touching components.
-- **Resume download** — served from `public/resume.pdf` through a reusable `ResumeButton` component.
+- **Data-driven content** — profile metadata, experience, projects, skills, education, and resume configuration live under `src/data/`, so content updates don't require touching components.
+- **Resume download** — bundled from `src/assets/Danish_Qureshi_FS_Resume.pdf` via `src/data/resume.ts` and served through a reusable `ResumeButton` component.
 - **Copy-to-clipboard contact** — copying the email shows an ephemeral toast with success or failure feedback.
 - **Exit-intent popup** — requires 9 seconds of desktop engagement before a top-edge mouse leave triggers, or 14 seconds plus 75% scroll depth on touch devices. Dismissals are remembered for the session, and the footer exposes a manual trigger.
 - **Service worker + notifications** — registers `public/sw.js` for notification click handling and deep-linking, with a `NotificationPreferences` UI component that is currently commented out in `src/App.tsx` pending backend support.
@@ -58,16 +58,16 @@ Vite serves the app at the URL printed in the terminal, typically `http://localh
 ├── public/
 │   ├── favicon.svg
 │   ├── icons.svg
-│   ├── resume.pdf        # Downloadable resume
 │   └── sw.js             # Service worker (notification clicks)
 ├── src/
+│   ├── assets/           # Downloadable resume PDF and static assets
 │   ├── components/
 │   │   ├── About/ Experience/ Projects/ Skills/   # Page sections
-│   │   ├── Contact/ Hero/ Footer/ Navbar/
+│   │   ├── Education/ Contact/ Hero/ Footer/ Navbar/
 │   │   ├── Common/                              # ResumeButton, Toast
 │   │   ├── ExitIntentPopup/
 │   │   └── NotificationPreferences/
-│   ├── data/             # experience, projects, skills, resume config
+│   ├── data/             # profile, experience, projects, skills, education, resume config
 │   ├── hooks/            # useScrollSpy, useExitIntent, useEngagementTimer, useServiceWorker
 │   ├── styles/           # global styles and CSS variables
 │   ├── types/            # shared TypeScript interfaces
@@ -81,12 +81,14 @@ Vite serves the app at the URL printed in the terminal, typically `http://localh
 
 Most content changes are confined to `src/data/`:
 
+- `profile.ts` — professional title, email, and GitHub/LinkedIn links.
 - `experience.ts` — roles, companies, contributions, and technologies.
 - `projects.ts` — project write-ups, links, and optional engineering-decision notes.
 - `skills.ts` — skill categories and their items.
-- `resume.ts` — resume file path and download filename.
+- `education.ts` — degree programs, institutions, periods, and grades.
+- `resume.ts` — resume file import and download filename.
 
-Replace `public/resume.pdf` to update the downloadable resume, and keep the `filename` in `src/data/resume.ts` in sync if you want a different download name.
+Replace `src/assets/Danish_Qureshi_FS_Resume.pdf` (imported by `src/data/resume.ts`) to update the downloadable resume, and keep the `filename` in `src/data/resume.ts` in sync if you want a different download name.
 
 ## Notes
 

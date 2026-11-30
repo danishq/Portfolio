@@ -1,3 +1,4 @@
+import { PROFILE_CONFIG } from '../../data/profile';
 import './Footer.css';
 
 interface FooterProps {
@@ -15,16 +16,16 @@ export function Footer({ onTriggerExitIntent }: FooterProps) {
     <footer className="footer" role="contentinfo">
       <div className="container footer-container">
         <div className="footer-left">
-          <div className="footer-name">Danish Qureshi</div>
+          <div className="footer-name">{PROFILE_CONFIG.name}</div>
           <div className="footer-copyright">
-            © {currentYear} Danish Qureshi. Built with React &amp; TypeScript.
+            © {currentYear} {PROFILE_CONFIG.name}. Built with React &amp; TypeScript.
           </div>
         </div>
 
         <div className="footer-right">
           <div className="footer-links">
             <a
-              href="https://github.com/danishq"
+              href={PROFILE_CONFIG.github.url}
               target="_blank"
               rel="noopener noreferrer"
               className="footer-link"
@@ -32,14 +33,14 @@ export function Footer({ onTriggerExitIntent }: FooterProps) {
               GitHub
             </a>
             <a
-              href="https://linkedin.com/in/danishqureshi08"
+              href={PROFILE_CONFIG.linkedin.url}
               target="_blank"
               rel="noopener noreferrer"
               className="footer-link"
             >
               LinkedIn
             </a>
-            <a href="mailto:dqureshi08@gmail.com" className="footer-link">
+            <a href={`mailto:${PROFILE_CONFIG.email}`} className="footer-link">
               Email
             </a>
           </div>

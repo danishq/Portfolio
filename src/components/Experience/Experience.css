@@ -1,7 +1,7 @@
 .experience-timeline {
   display: flex;
   flex-direction: column;
-  gap: 36px;
+  gap: 24px;
   position: relative;
 }
 
@@ -9,7 +9,7 @@
   background-color: var(--color-card);
   border: 1px solid var(--color-border);
   border-radius: var(--radius-xl);
-  padding: 36px;
+  padding: 26px 28px;
   box-shadow: var(--shadow-sm);
   transition: all 0.2s ease;
   position: relative;
@@ -28,7 +28,7 @@
   display: flex;
   justify-content: space-between;
   align-items: flex-start;
-  margin-bottom: 20px;
+  margin-bottom: 14px;
   gap: 16px;
 }
 
@@ -81,20 +81,20 @@
 }
 
 .experience-summary {
-  font-size: 1rem;
+  font-size: 0.975rem;
   font-weight: 600;
-  line-height: 1.6;
+  line-height: 1.55;
   color: var(--color-text-primary);
-  margin-bottom: 24px;
-  padding-bottom: 16px;
+  margin-bottom: 16px;
+  padding-bottom: 12px;
   border-bottom: 1px solid var(--color-border-subtle);
 }
 
 .experience-contributions {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  gap: 14px 24px;
-  margin-bottom: 28px;
+  gap: 10px 20px;
+  margin-bottom: 20px;
 }
 
 .contribution-item {
@@ -118,7 +118,7 @@
   display: flex;
   flex-wrap: wrap;
   gap: 8px;
-  padding-top: 20px;
+  padding-top: 14px;
   border-top: 1px solid var(--color-border-subtle);
 }
 

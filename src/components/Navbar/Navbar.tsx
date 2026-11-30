@@ -1,4 +1,5 @@
 import { useState, useEffect } from 'react';
+import { PROFILE_CONFIG } from '../../data/profile';
 import { ResumeButton } from '../Common/ResumeButton';
 import { useScrollSpy } from '../../hooks/useScrollSpy';
 import './Navbar.css';
@@ -14,17 +15,20 @@ const NAV_ITEMS: NavItem[] = [
   { label: 'Experience', href: '#experience', id: 'experience' },
   { label: 'Projects', href: '#projects', id: 'projects' },
   { label: 'Skills', href: '#skills', id: 'skills' },
+  { label: 'Education', href: '#education', id: 'education' },
   { label: 'Contact', href: '#contact', id: 'contact' },
 ];
 
+const SECTION_IDS = NAV_ITEMS.map((item) => item.id);
+
 export function Navbar() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
-  const activeSection = useScrollSpy(['about', 'experience', 'projects', 'skills', 'contact']);
+  const activeSection = useScrollSpy(SECTION_IDS);
 
   // Close mobile menu on resize or Esc
   useEffect(() => {
     const handleResize = () => {
-      if (window.innerWidth > 820) {
+      if (window.innerWidth > 900) {
         setMobileMenuOpen(false);
       }
     };
@@ -50,10 +54,10 @@ export function Navbar() {
       <header className="navbar" role="banner">
         <div className="container navbar-container">
           <a href="#" className="navbar-brand" aria-label="Danish Qureshi Portfolio Home">
-            <div className="brand-mark">DQ</div>
+            <div className="brand-mark">{PROFILE_CONFIG.initials}</div>
             <div className="brand-text">
-              <span className="brand-name">Danish Qureshi</span>
-              <span className="brand-role">Backend-focused Full Stack</span>
+              <span className="brand-name">{PROFILE_CONFIG.name}</span>
+              <span className="brand-role">{PROFILE_CONFIG.shortRole}</span>
             </div>
           </a>
 

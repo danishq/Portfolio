@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import { PROFILE_CONFIG } from '../../data/profile';
 import './Contact.css';
 
 interface ContactProps {
@@ -7,7 +8,7 @@ interface ContactProps {
 
 export function Contact({ onCopySuccess }: ContactProps) {
   const [copied, setCopied] = useState(false);
-  const email = 'dqureshi08@gmail.com';
+  const { email, github, linkedin, name } = PROFILE_CONFIG;
 
   const handleCopyEmail = async () => {
     try {
@@ -16,7 +17,7 @@ export function Contact({ onCopySuccess }: ContactProps) {
       onCopySuccess('Email copied to clipboard!');
       setTimeout(() => setCopied(false), 2000);
     } catch {
-      onCopySuccess('Failed to copy. Please manually copy dqureshi08@gmail.com');
+      onCopySuccess(`Failed to copy. Please manually copy ${email}`);
     }
   };
 
@@ -69,14 +70,14 @@ export function Contact({ onCopySuccess }: ContactProps) {
               <div className="contact-method-top">
                 <span className="contact-method-label">LinkedIn</span>
                 <a
-                  href="https://linkedin.com/in/danishqureshi08"
+                  href={linkedin.url}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="contact-action-btn"
-                  aria-label="Visit Danish's LinkedIn profile"
+                  aria-label={`Visit ${name}'s LinkedIn profile`}
                 >
                   <span>Connect</span>
-                  <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5">
+                  <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" aria-hidden="true">
                     <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
                     <polyline points="15 3 21 3 21 9" />
                     <line x1="10" y1="14" x2="21" y2="3" />
@@ -84,13 +85,13 @@ export function Contact({ onCopySuccess }: ContactProps) {
                 </a>
               </div>
               <a
-                href="https://linkedin.com/in/danishqureshi08"
+                href={linkedin.url}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="contact-method-value"
                 title="LinkedIn Profile"
               >
-                in/danishqureshi08
+                {linkedin.displayUrl}
               </a>
             </div>
 
@@ -99,14 +100,14 @@ export function Contact({ onCopySuccess }: ContactProps) {
               <div className="contact-method-top">
                 <span className="contact-method-label">GitHub</span>
                 <a
-                  href="https://github.com/danishq"
+                  href={github.url}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="contact-action-btn"
-                  aria-label="Visit Danish's GitHub profile"
+                  aria-label={`Visit ${name}'s GitHub profile`}
                 >
                   <span>Explore</span>
-                  <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5">
+                  <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" aria-hidden="true">
                     <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
                     <polyline points="15 3 21 3 21 9" />
                     <line x1="10" y1="14" x2="21" y2="3" />
@@ -114,13 +115,13 @@ export function Contact({ onCopySuccess }: ContactProps) {
                 </a>
               </div>
               <a
-                href="https://github.com/danishq"
+                href={github.url}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="contact-method-value"
                 title="GitHub Profile"
               >
-                github.com/danishq
+                {github.displayUrl}
               </a>
             </div>
           </div>

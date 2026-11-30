@@ -2,66 +2,46 @@ import type { ProjectItem } from '../types';
 
 export const PROJECTS: ProjectItem[] = [
   {
-    id: 'codebase-intelligence',
-    title: 'AI-Assisted Codebase Intelligence',
-    subtitle: 'Knowledge Graph Integration via Model Context Protocol (MCP)',
-    description:
-      'Integrated Graphify across four repositories (React, Spring Boot, WordPress, and Shopify) to generate codebase knowledge graphs and expose them to AI coding agents via MCP.',
-    technologies: ['Graphify', 'Python', 'Model Context Protocol (MCP)', 'Antigravity'],
-    contributions: [
-      'Generated individual and unified knowledge graphs mapping relationships between files, functions, imports, and dependencies across four distinct codebases.',
-      'Configured Graphify MCP integration with Antigravity, enabling coding agents to query repository knowledge graphs and retrieve codebase context for code exploration and dependency analysis.',
-      'Structured graph representations to provide relevant structural context without requiring full repository file dumps in agent workflows.',
-    ],
-    engineeringDecisions: {
-      approach:
-        'Used Graphify to statically analyze files, functions, and import paths across React, Spring Boot, WordPress, and Shopify repositories, producing unified graph representations of cross-file dependencies.',
-      tradeOffs:
-        'Connecting the knowledge graph via an MCP server allows coding agents to query specific graph neighborhoods on demand. This provides structural context while avoiding the token overhead and hallucination risks of feeding raw repository files into prompts.',
-    },
-    featured: true,
-  },
-  {
     id: 'adflipr-woocommerce',
     title: 'AdFlipr for WooCommerce',
     subtitle: 'WordPress & WooCommerce Integration Plugin',
     description:
-      'An integration plugin connecting WooCommerce stores with AdFlipr via REST APIs and webhooks for product, order, checkout, and abandoned cart events.',
-    technologies: ['PHP', 'WordPress', 'WooCommerce', 'REST APIs', 'Webhooks'],
+      'Developed a WooCommerce integration plugin connecting online stores with the AdFlipr SaaS platform for product, order, checkout, revenue, and abandoned-cart event synchronization.',
+    technologies: ['PHP', 'WordPress', 'WooCommerce', 'REST APIs'],
     contributions: [
-      'Developed a standalone WordPress plugin connecting WooCommerce e-commerce stores with AdFlipr.',
-      'Implemented product and order data synchronization using WooCommerce APIs.',
-      'Processed webhook events for checkout activity and abandoned cart occurrences.',
-      'Built secure authentication handling between merchant stores and AdFlipr endpoints.',
+      'Implemented WordPress REST API endpoints for store integration and event synchronization.',
+      'Developed webhook processing and secure authentication for merchant store connections.',
+      'Implemented event handling for product, order, checkout, revenue, and abandoned-cart marketing automation workflows.',
+      'Published the source code under the GPL license for open-source distribution through the WordPress plugin ecosystem.',
     ],
     githubUrl: 'https://github.com/devadflipr/adflipr',
     engineeringDecisions: {
       approach:
-        'Utilized standard WordPress plugin architecture and WooCommerce action hooks to capture checkout actions, order updates, and cart abandonment events as they occur.',
+        'Built on standard WordPress plugin architecture and WooCommerce action hooks to capture product, checkout, order, revenue, and abandoned-cart events in real time.',
       tradeOffs:
-        'Dispatched webhook events directly to AdFlipr REST endpoints with token authentication rather than storing event queues in merchant databases, minimizing plugin overhead on store checkout response times.',
+        'Dispatched authenticated webhook payloads directly to AdFlipr REST endpoints instead of queuing intermediate tables in store databases, minimizing overhead on storefront checkout performance.',
     },
     featured: true,
   },
   {
-    id: 'notes-management-system',
-    title: 'Notes Management System',
-    subtitle: 'Full-Stack Application with Spring Boot & PostgreSQL',
+    id: 'codebase-intelligence',
+    title: 'AI-Assisted Codebase Intelligence',
+    subtitle: 'Knowledge Graph Integration via Model Context Protocol (MCP)',
     description:
-      'A full-stack notes management application with token-based authentication, a Spring Boot REST API, PostgreSQL persistence, and a React frontend.',
-    technologies: ['Java', 'Spring Boot', 'Spring Security', 'Spring Data JPA', 'PostgreSQL', 'React'],
+      'Integrated Graphify across four repositories (React, Spring Boot, WordPress, and Shopify), generating individual and unified codebase knowledge graphs.',
+    technologies: ['Graphify', 'Python', 'Antigravity', 'MCP'],
     contributions: [
-      'Developed RESTful API endpoints for note creation, retrieval, updates, and deletion in Spring Boot.',
-      'Implemented secure token-based authentication and endpoint authorization using Spring Security.',
-      'Configured relational schema mappings and query persistence using Spring Data JPA with PostgreSQL.',
-      'Built a React frontend to manage authentication states and notes CRUD interactions.',
+      'Mapped relationships between files, functions, imports, and dependencies across four codebases.',
+      'Enabled cross-repository code navigation across React, Spring Boot, WordPress, and Shopify services.',
+      'Analyzed end-to-end execution flows across frontend, backend, and e-commerce integration layers.',
+      'Configured Graphify MCP integration with Antigravity, enabling AI coding agents to access repository knowledge graphs and retrieve codebase context for intelligent code exploration and dependency analysis.',
     ],
     engineeringDecisions: {
       approach:
-        'Organized the backend into distinct Controller, Service, and Repository layers to enforce separation between HTTP routing, business logic, and database persistence.',
+        'Used Graphify to map files, functions, imports, and cross-file dependencies into individual and unified knowledge graphs across all four repositories.',
       tradeOffs:
-        'Chose stateless JWT authentication to keep API endpoints session-independent, paired with Spring Data JPA for straightforward object-relational mapping without manual SQL boilerplate.',
+        'Exposing the graph via an MCP server lets coding agents query scoped graph neighborhoods for dependency analysis rather than loading full repository file trees into prompt context.',
     },
-    featured: false,
+    featured: true,
   },
 ];

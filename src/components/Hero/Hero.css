@@ -1,6 +1,6 @@
 .hero-section {
-  padding-top: 80px;
-  padding-bottom: 72px;
+  padding-top: 48px;
+  padding-bottom: 44px;
   border-bottom: 1px solid var(--color-border);
   position: relative;
   background: radial-gradient(circle at 85% 20%, rgba(88, 101, 242, 0.04) 0%, transparent 50%);
@@ -24,7 +24,7 @@
   border: 1px solid var(--color-accent-border);
   padding: 6px 14px;
   border-radius: var(--radius-full);
-  margin-bottom: 24px;
+  margin-bottom: 16px;
 }
 
 .hero-eyebrow-dot {
@@ -36,12 +36,12 @@
 }
 
 .hero-title {
-  font-size: 3.25rem;
+  font-size: 3rem;
   font-weight: 750;
   line-height: 1.15;
   letter-spacing: -0.04em;
   color: var(--color-text-primary);
-  margin-bottom: 24px;
+  margin-bottom: 16px;
 }
 
 .hero-title-accent {
@@ -49,19 +49,19 @@
 }
 
 .hero-subtitle {
-  font-size: 1.25rem;
-  line-height: 1.65;
+  font-size: 1.15rem;
+  line-height: 1.6;
   color: var(--color-text-secondary);
   max-width: 720px;
-  margin-bottom: 36px;
+  margin-bottom: 24px;
 }
 
 .hero-actions {
   display: flex;
   align-items: center;
   flex-wrap: wrap;
-  gap: 16px;
-  margin-bottom: 40px;
+  gap: 14px;
+  margin-bottom: 28px;
 }
 
 .hero-btn-primary {
@@ -89,9 +89,9 @@
   display: flex;
   align-items: center;
   gap: 20px;
-  padding-top: 24px;
+  padding-top: 18px;
   border-top: 1px solid var(--color-border);
-  margin-bottom: 32px;
+  margin-bottom: 20px;
 }
 
 .hero-social-link {
@@ -126,8 +126,8 @@
 
 @media (max-width: 768px) {
   .hero-section {
-    padding-top: 48px;
-    padding-bottom: 52px;
+    padding-top: 32px;
+    padding-bottom: 36px;
   }
 
   .hero-title {

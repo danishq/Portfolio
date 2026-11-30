@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import { useEngagementTimer } from '../../hooks/useEngagementTimer';
+import { PROFILE_CONFIG } from '../../data/profile';
 import { downloadResumeFile, RESUME_CONFIG } from '../../data/resume';
 import './ExitIntentPopup.css';
 
@@ -13,7 +14,7 @@ export function ExitIntentPopup({ isOpen, onClose, onCopySuccess }: ExitIntentPo
   const { formattedDuration } = useEngagementTimer();
   const [copied, setCopied] = useState(false);
   const modalRef = useRef<HTMLDivElement>(null);
-  const email = 'dqureshi08@gmail.com';
+  const { email, github, linkedin } = PROFILE_CONFIG;
 
   // Handle focus trapping
   useEffect(() => {
@@ -61,7 +62,7 @@ export function ExitIntentPopup({ isOpen, onClose, onCopySuccess }: ExitIntentPo
       onCopySuccess('Email copied to clipboard!');
       setTimeout(() => setCopied(false), 2000);
     } catch {
-      onCopySuccess('Failed to copy. Please manually copy dqureshi08@gmail.com');
+      onCopySuccess(`Failed to copy. Please manually copy ${email}`);
     }
   };
 
@@ -194,7 +195,7 @@ export function ExitIntentPopup({ isOpen, onClose, onCopySuccess }: ExitIntentPo
           <span className="exit-social-label">Connect:</span>
           <div className="exit-social-links">
             <a
-              href="https://linkedin.com/in/danishqureshi08"
+              href={linkedin.url}
               target="_blank"
               rel="noopener noreferrer"
               className="exit-social-link"
@@ -205,7 +206,7 @@ export function ExitIntentPopup({ isOpen, onClose, onCopySuccess }: ExitIntentPo
               <span>LinkedIn Profile</span>
             </a>
             <a
-              href="https://github.com/danishq"
+              href={github.url}
               target="_blank"
               rel="noopener noreferrer"
               className="exit-social-link"

@@ -1,7 +1,7 @@
 .footer {
   background-color: var(--color-card);
   border-top: 1px solid var(--color-border);
-  padding: 40px 0;
+  padding: 28px 0;
   margin-top: auto;
 }
 
@@ -45,16 +45,13 @@
 .footer-link {
   font-size: 0.875rem;
   text-decoration: underline;
+  text-underline-offset: 3px;
   color: var(--color-text-secondary);
   transition: color 0.15s ease;
 }
 
 .footer-link:hover {
   color: var(--color-accent);
-  transform: scale(1.5);
-  background-color: var(--color-text-accent);
-  padding: 12px;
-  border-radius: 8px;
 }
 
 .footer-back-to-top {

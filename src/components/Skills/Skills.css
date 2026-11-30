@@ -1,14 +1,14 @@
 .skills-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(310px, 1fr));
-  gap: 24px;
+  gap: 18px;
 }
 
 .skill-category-card {
   background-color: var(--color-card);
   border: 1px solid var(--color-border);
   border-radius: var(--radius-lg);
-  padding: 24px;
+  padding: 20px;
   box-shadow: var(--shadow-sm);
   transition: all 0.2s ease;
   display: flex;
@@ -51,6 +51,13 @@
   padding: 6px 12px;
   border-radius: var(--radius-sm);
   transition: all 0.15s ease;
+}
+
+.skill-badge--featured {
+  color: var(--color-accent);
+  background-color: var(--color-accent-light);
+  border-color: var(--color-accent-border);
+  font-weight: 600;
 }
 
 .skill-badge:hover {

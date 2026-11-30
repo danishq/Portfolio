@@ -6,6 +6,7 @@
   --color-text-secondary: #383d44;
   --color-text-muted: #94A3B8;
   --color-border: #E5E7EB;
+  --color-border-strong: #CBD5E1;
   --color-border-subtle: #F1F5F9;
   --color-border-focus: #5865F2;
   
@@ -40,6 +41,6 @@
   /* Layout */
   --max-width: 1040px;
   --nav-height: 64px;
-  --section-spacing: 96px;
-  --section-spacing-mobile: 64px;
+  --section-spacing: 56px;
+  --section-spacing-mobile: 40px;
 }

@@ -11,7 +11,7 @@ export function Experience() {
             Engineering Experience
           </h2>
           <p className="section-lead">
-            Building backend services, application workflows, and responsive frontend systems.
+            Delivering Java and Spring Boot services, modular React interfaces, and Adobe Target website personalization.
           </p>
         </div>
 
@@ -28,10 +28,19 @@ export function Experience() {
                     <span>{exp.role}</span>
                     {exp.isCurrent && <span className="current-badge">Current Role</span>}
                   </h3>
-                  <div className='experience-company-wrapper'>
-                    <button className='experience-company' onClick={() => window.open(exp.link?.[0], '_blank')}>
-                      {exp.company}
-                    </button>
+                  <div className="experience-company-wrapper">
+                    {exp.link?.[0] ? (
+                      <a
+                        href={exp.link[0]}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="experience-company"
+                      >
+                        {exp.company}
+                      </a>
+                    ) : (
+                      <span className="experience-company">{exp.company}</span>
+                    )}
                   </div>
                 </div>
                 <div className="experience-period">{exp.period}</div>
